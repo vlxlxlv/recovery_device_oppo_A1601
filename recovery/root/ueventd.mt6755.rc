@@ -1,0 +1,2 @@
+/dev/android_adb          0660   root       adb
+/dev/android_adb_enable   0660   root       adb
