@@ -4,6 +4,7 @@
 /system             ext4      /dev/block/platform/mtk-msdc.0/by-name/system                flags=display="System";backup=1
 /system_image       emmc      /dev/block/platform/mtk-msdc.0/by-name/system                flags=display="System Image";backup=1;flashimg=1
 /data               ext4      /dev/block/platform/mtk-msdc.0/by-name/userdata              flags=encryptable=/dev/block/platform/mtk-msdc.0/by-name/metadata
+/metadata           emmc      /dev/block/platform/mtk-msdc.0/by-name/metadata              flags=display="Metadata";backup=1
 /cache              ext4      /dev/block/platform/mtk-msdc.0/by-name/cache                 flags=display="Cache"
 /protect_f          ext4      /dev/block/platform/mtk-msdc.0/by-name/protect1              flags=display="Protect_f";backup=1
 /protect_s          ext4      /dev/block/platform/mtk-msdc.0/by-name/protect2              flags=display="Protect_s";backup=1
