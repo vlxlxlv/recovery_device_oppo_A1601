@@ -1,0 +1,5 @@
+PRODUCT_MAKEFILES := \
+    $(LOCAL_DIR)/omni_A1601.mk
+
+COMMON_LUNCH_CHOICES := \
+    omni_A1601-eng
